@@ -1,6 +1,6 @@
 {
-  "homepage": "https://urbanhobbit.github.io/cio-game-multilanguage",
-  "name": "cio-game-ml",
+  "homepage": "https://urbanhobbit.github.io/InfoChiefGame",
+  "name": "info-chief-game",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -11,7 +11,6 @@
     "preview": "vite preview",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
-  
   },
   "dependencies": {
     "i18next": "^23.11.5",
